@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "ava": "^2.4.0",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "prettier": "^1.18.2"
   },
   "keywords": []
